@@ -1,30 +1,16 @@
 # C++ Learning
 
-Repository to document my journey learning **C++** fundamentals, syntax, and exercises.
+Repository to document my journey learning **C++** fundamentals, syntax, and problem solving.
 
-As a 2nd-year Computer Science student with a background in **C**, this space is dedicated to practicing C++ concepts and building a solid foundation.
-
----
-
-## 📚 Topics Roadmap
-
-- [ ] Basic syntax (`cin` / `cout`, data types, loops, conditionals)
-- [ ] Functions & references (`&`)
-- [ ] `std::string`
-- [ ] `std::vector`
-- [ ] File handling (`fstream`)
-- [ ] Object-Oriented Programming (Classes, Objects, Constructors)
+As a 2nd-year Computer Science student with a background in **C**, this space is dedicated to practicing C++ concepts and tracking my progress on **LeetCode**.
 
 ---
 
-## 📂 Structure
+## 📁 Structure
 
-*As I add exercises, they will be organized into folders by topic:*
+All solved problems are organized inside:
 
-- `01-basics/` — input/output, logic, and syntax exercises
-- `02-strings/` — working with `std::string`
-- `03-vectors/` — dynamic arrays with `std::vector`
-- `04-oop/` — classes and object-oriented concepts
+- `leet-code-solutions/` — solutions submitted directly from LeetCode (with code and problem descriptions)
 
 ---
 
