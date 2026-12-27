@@ -1,8 +1,8 @@
 # C++ Learning
 
-Repository to document my journey learning **C++** fundamentals, syntax, and problem solving.
 
-As a 2nd-year Computer Science student with a background in **C**, this space is dedicated to practicing C++ concepts and tracking my progress on **LeetCode**.
+
+This space is dedicated to practicing C++ concepts and tracking my progress on **LeetCode**.
 
 ---
 
